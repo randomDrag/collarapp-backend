@@ -1,0 +1,55 @@
+# Compiled output
+/dist
+/node_modules
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# OS
+.DS_Store
+
+# Tests
+/coverage
+/.nyc_output
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.cproject
+.settings/
+/.vscode
+*.swp
+*.swo
+*.iml
+
+# NestJS specific
+/dist
+/node_modules
+/npm-debug.log
+/yarn-error.log
+/docker-compose.yml.user
+
+# Environment variables — sab ignore, sirf .env.example commit hoga
+.env
+.env.local
+.env.dev
+.env.sqe
+.env.uat
+.env.prod
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Databases
+database/*.sqlite
+database/*.db
+
+# TypeScript
+*.tsbuildinfo
